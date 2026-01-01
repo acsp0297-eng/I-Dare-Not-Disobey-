@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>•</title>
+    <style>
+        /* TWO COLORS: BLACK AND MAXIMUM RED */
+        :root {
+            --bg: #000000;
+            --signal: #FF0000;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body, html {
+            margin: 0; padding: 0;
+            background-color: var(--bg);
+            color: var(--signal);
+            font-family: 'Courier New', Courier, monospace;
+            height: 100%; width: 100%;
+            display: flex; flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* The Shadows: Dark Team Lineup */
+        .huddle {
+            position: fixed;
+            bottom: 0; width: 100%; height: 25vh;
+            display: flex; justify-content: center; align-items: flex-end;
+            gap: 10px; opacity: 0.3; pointer-events: none; z-index: 1;
+        }
+        .member {
+            width: 12%; height: 120px;
+            background: var(--bg);
+            box-shadow: 0 0 30px var(--signal);
+            border-radius: 50% 50% 0 0;
+        }
+
+        /* Container ensures everything stays centered on any screen size */
+        .main-container {
+            flex: 1;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            padding: 20px; z-index: 10;
+        }
+
+        /* Urgent Philosophical Hook */
+        .hook {
+            font-size: 1rem; /* Scaled for small screens */
+            line-height: 1.4;
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+            font-weight: 900;
+            text-transform: uppercase;
+            width: 100%;
+        }
+
+        /* THE TRAP: Large touch-block for the email */
+        .email-block {
+            width: 100%;
+            max-width: 320px;
+            text-decoration: none;
+            color: var(--signal);
+            border: 2px solid var(--signal);
+            padding: 25px 10px;
+            display: block;
+            transition: background 0.2s;
+        }
+        
+        .email-address {
+            font-size: 1.1rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            word-break: break-all; /* Ensures it never overflows screen width */
+        }
+
+        .email-block:active {
+            background: var(--signal);
+            color: var(--bg);
+        }
+
+        .sub-hook {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* The Final Command */
+        .footer-mantra {
+            padding: 30px 0;
+            font-size: 0.75rem;
+            letter-spacing: 5px;
+            text-transform: lowercase;
+            opacity: 0.8;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="hook">
+            BLINK AND IT IS GONE. <br><br>
+            STAY WITH THE CROWD <br>
+            OR ASCEND INTO THE VOID. <br><br>
+            WILL YOU TAKE THE STEP?
+        </div>
+
+        <a href="mailto:no.one@hackermail.com?subject=ASCENT&body=." class="email-block">
+            <span class="email-address">no.one@hackermail.com</span>
+            <div style="font-size: 0.6rem; margin-top: 10px; letter-spacing: 3px;">[ SEND SIGNAL ]</div>
+        </a>
+
+        <div class="sub-hook">
+            Master your acuity. <br>
+            The year is turning.
+        </div>
+    </div>
+
+    <div class="huddle">
+        <div class="member" style="height: 100px;"></div>
+        <div class="member" style="height: 140px;"></div>
+        <div class="member" style="height: 120px; opacity: 1;"></div>
+        <div class="member" style="height: 150px;"></div>
+        <div class="member" style="height: 110px;"></div>
+    </div>
+
+    <div class="footer-mantra">i dare not disobey.</div>
+
+</body>
+</html>
